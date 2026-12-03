@@ -1,13 +1,121 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Jack Tian: systems engineering portfolio covering AI agents, retrieval and distributed data platforms."><title>Senior AI Engineer &amp; Systems Architect | Jack Tian</title><link rel="stylesheet" href="style.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="frame header"><a href="index.html" class="brand"><span aria-hidden="true">HT</span>Jack Tian</a><nav aria-label="Portfolio"><a href="index.html" aria-current="page">Overview</a><a href="research-agent.html">Agent systems</a><a href="academic-search.html">Data platform</a><a href="experience.html">Experience</a></nav></div></header>
-<main id="main" class="frame">
-<section class="hero"><div><p class="eyebrow">Engineering portfolio</p><h1>AI systems<br>that stand up<br>to scrutiny.</h1><p class="lede">I’m Jack Tian, an AI systems architect and hands-on engineer. I build research agents, search platforms, and the data infrastructure they depend on.</p><div class="actions"><a class="button" href="#case-studies">Explore case studies</a><a class="button quiet" href="experience.html">View experience</a></div></div>
-<aside class="side"><p class="eyebrow">Engineering focus</p><ol class="layers"><li><strong>Agent execution</strong><span>Tool use · multi-turn state · streaming</span></li><li><strong>Retrieval and evidence</strong><span>Scholarly search · PostgreSQL · RAG</span></li><li><strong>Data and model infrastructure</strong><span>Spark pipelines · Qwen on Ascend</span></li></ol></aside></section>
-<section class="signals" aria-label="Career highlights"><div><strong>8+ years</strong><span>Applied AI &amp; engineering</span></div><div><strong>10-person team</strong><span>Built and led an algorithm team</span></div><div><strong>Nanjing, China</strong><span>Open to roles supporting remote work from mainland China</span></div></section>
-<section class="section" id="case-studies"><p class="eyebrow">Selected work</p><h2>Engineering decisions,<br>with context.</h2><div class="grid">
-<article class="card"><p class="eyebrow">Agent architecture</p><h3>Research Agent Platform</h3><p>How a scholarly research workflow connects paper and patent tools, preserves state across turns, and streams progress during long jobs.</p><p class="tags">Python · FastAPI · Redis · SSE</p><a href="research-agent.html">Read the agent case study</a></article>
-<article class="card"><p class="eyebrow">Search infrastructure</p><h3>Academic Data Platform</h3><p>How parallel full-text indexes separate English stemming from exact-token matching, and how staging checks keep performance claims honest.</p><p class="tags">PostgreSQL · GIN · OpenAlex · Semantic Scholar</p><a href="academic-search.html">Read the data-platform case study</a></article></div></section>
-<section class="section extra"><div><p class="eyebrow">Beyond retrieval</p><h2>Tools people can use.</h2></div><div><h3>From algorithms to deployment</h3><p>My earlier work includes medical imaging, industrial safety inspection, multilingual OCR, and mobile inference. I also built StoryPilot, a long-form writing tool with structured story data available via API.</p><p><a href="experience.html#builder">See leadership and independent work</a></p></div></section>
-</main>
-<footer><div class="frame foot"><span>Jack Tian · Engineering Portfolio</span><a href="index.html">Portfolio home</a></div></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jack Tian, AI Systems Architect. Selected work in research agents, scholarly search, patent data pipelines, and model deployment.">
+  <title>Jack Tian | AI Systems Architect</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .home .hero h1{font-size:clamp(2.55rem,6.3vw,5.4rem);max-width:15ch}
+    .home h2{font-size:clamp(1.85rem,4.45vw,3.25rem)}
+    .home .hero .side{align-self:center}
+    .home .section-intro{max-width:65ch;color:var(--muted);margin-top:.65rem}
+    .home .card .meta{display:inline-block;color:#315078;background:var(--tint);border-radius:4px;padding:.18rem .45rem;font-size:.84rem;font-weight:650}
+    .home .card .tags{color:var(--blue);font-weight:650}
+    .home .section:last-child{border-bottom:0}
+    .home .contact{background:var(--tint);border:1px solid var(--line);padding:clamp(1.15rem,4vw,2rem);border-radius:12px}
+    .home .contact .section-intro{margin-top:.7rem}
+    @media(max-width:760px){.home .hero h1{max-width:16ch}.home .hero{padding-top:2.55rem}}
+  </style>
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="frame header">
+    <a href="index.html" class="brand"><span aria-hidden="true">JT</span>Jack Tian</a>
+    <nav aria-label="Portfolio">
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="research-agent.html">Agent systems</a>
+      <a href="academic-search.html">Data platform</a>
+      <a href="experience.html">Experience</a>
+    </nav>
+  </div></header>
+  <main id="main" class="frame">
+    <section class="hero" aria-labelledby="home-title">
+      <div>
+        <p class="eyebrow">Jack Tian · Engineering portfolio</p>
+        <h1 id="home-title">AI Systems Architect</h1>
+        <p class="lede">I build research agents, scholarly search systems, and the data pipelines and model services they depend on. I work hands-on across architecture, implementation, and deployment.</p>
+        <div class="actions">
+          <a class="button" href="#case-studies">Explore selected work</a>
+          <a class="button quiet" href="experience.html">View career history</a>
+        </div>
+      </div>
+      <aside class="side">
+        <p class="eyebrow">Current work</p>
+        <ol class="layers">
+          <li><strong>Architect at Huawei</strong><span>AI systems for patent and scholarly data</span></li>
+          <li><strong>Based in Nanjing, China</strong><span>Open to remote roles and contracts from mainland China</span></li>
+        </ol>
+      </aside>
+    </section>
+    <section class="signals" aria-label="Career highlights">
+      <div><strong>8+ years</strong><span>Applied AI and engineering delivery</span></div>
+      <div><strong>10-person team</strong><span>Built and led an algorithm engineering team</span></div>
+      <div><strong>9 invention patents</strong><span>Authored or contributed to</span></div>
+    </section>
+    <section class="section" id="case-studies">
+      <p class="eyebrow">Selected work</p>
+      <h2>Agents, retrieval, and AI infrastructure</h2>
+      <p class="section-intro">What I worked on, the engineering decisions I made, and what has been validated.</p>
+      <div class="grid">
+        <article class="card">
+          <p class="eyebrow">01 / Agent architecture</p>
+          <h3>Research Agent Platform</h3>
+          <p>Designed multi-turn workflows connecting paper and patent search. The design uses Redis-backed task state and SSE to report progress on long-running research jobs.</p>
+          <p class="meta">ECS integration validation ongoing</p>
+          <p class="tags">Python · FastAPI · Redis · SSE</p>
+          <a href="research-agent.html">Read the agent case study</a>
+        </article>
+        <article class="card">
+          <p class="eyebrow">02 / Search infrastructure</p>
+          <h3>Academic Data Platform</h3>
+          <p>Designed and tested PostgreSQL full-text search over hundreds of millions of records from public scholarly datasets. Used separate English and simple search indexes and analyzed query plans for representative Boolean searches.</p>
+          <p class="meta">Staging benchmarks, not production SLAs</p>
+          <p class="tags">PostgreSQL · tsvector · GIN · OpenAlex</p>
+          <a href="academic-search.html">Read the search case study</a>
+        </article>
+        <article class="card">
+          <p class="eyebrow">03 / Distributed data</p>
+          <h3>Patent Data Pipeline</h3>
+          <p>Designed a pipeline at billion-record scale for parsing and storing patent data. Spark handled batch processing; HDFS and HBase supported storage, and Kafka connected producer and consumer workflows.</p>
+          <p class="tags">Spark · HDFS · HBase · Kafka</p>
+        </article>
+        <article class="card">
+          <p class="eyebrow">04 / Model deployment</p>
+          <h3>Qwen on Huawei Ascend</h3>
+          <p>Deployed Qwen-series models on Huawei Ascend for summarization, translation, and embedding-related processing, integrating model capabilities into patent and academic-data services.</p>
+          <p class="tags">Qwen · Ascend · Model integration</p>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="skills">
+      <p class="eyebrow">Technical toolkit</p>
+      <h2>From model to service</h2>
+      <div class="grid">
+        <article class="card"><h3>Agents &amp; backend</h3><p>Python, FastAPI, Redis, and SSE for tool integration, multi-turn state, asynchronous jobs, and progress streaming.</p></article>
+        <article class="card"><h3>Search &amp; data engineering</h3><p>PostgreSQL full-text search and query-plan analysis; Spark, Kafka, HDFS, and HBase for ingestion and distributed processing.</p></article>
+        <article class="card"><h3>Model &amp; edge delivery</h3><p>Qwen, Ascend, and Docker for model delivery; PyTorch, OpenCV, ONNX, TensorRT, and mobile inference runtimes for applied vision.</p></article>
+        <article class="card"><h3>Architecture &amp; team leadership</h3><p>System decomposition, API contracts, technical decisions, and coordinated delivery from data preparation through validation.</p></article>
+      </div>
+    </section>
+    <section class="section extra" id="leadership">
+      <div><p class="eyebrow">Earlier experience</p><h2>Building teams and shipping applied AI</h2></div>
+      <div>
+        <p>I built and led a 10-person algorithm team and established a delivery process from requirements and labeling through training, deployment, and mobile integration. Earlier work includes multilingual OCR, medical-device imaging, and mobile computer vision.</p>
+        <p>I also built <strong>StoryPilot</strong>, an independent long-form writing tool whose structured story data is available through an API.</p>
+        <p><a href="experience.html">See the full career timeline and education</a></p>
+      </div>
+    </section>
+    <section class="section compact" id="opportunities">
+      <div class="contact">
+        <p class="eyebrow">Remote opportunities</p>
+        <h2>AI agent and platform engineering</h2>
+        <p class="section-intro">Open to full-time and contract opportunities that support working remotely from mainland China.</p>
+        <div class="actions"><a class="button" href="https://github.com/sanshengshijie">View GitHub profile</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="frame foot"><span>Jack Tian · Engineering Portfolio</span><a href="index.html">Portfolio home</a></div></footer>
+</body>
+</html>
